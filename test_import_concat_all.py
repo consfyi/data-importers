@@ -81,13 +81,13 @@ def run_all(tmp_path):
 
 
 def test_each_failed_source_is_reported_with_its_error(run_all):
-    result, report = run_all(fail=["palmetto-fur-the-season.json", "furski.json"])
+    result, report = run_all(fail=["woods-flock.json", "furski.json"])
 
     assert result.returncode == 0
     lines = sorted(report.read_text().splitlines())
     assert lines == [
         "furski.json https://reg.fur.ski: httpx.HTTPStatusError: Client error '403 Forbidden'",
-        "palmetto-fur-the-season.json https://reg.palmettofurtheseason.org: "
+        "woods-flock.json https://reg.woodsflock.com: "
         "httpx.HTTPStatusError: Client error '403 Forbidden'",
     ]
 
