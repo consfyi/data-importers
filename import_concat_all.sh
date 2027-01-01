@@ -51,11 +51,10 @@ run furlingame.json https://reg.furlingame.com
 run furski.json https://reg.fur.ski
 run further-confusion.json https://reg.furtherconfusion.org
 run furvana.json https://reg.furvana.org
-run indyfurcon.json https://reg.indyfurcon.com
+run indyfurcon.json https://reg.indyfurcon.org
 run its-ruff-out.json https://reg.ruffout.org
 run las-vegas-fur-con.json https://reg.lasvegasfurcon.org
 run megaplex.json https://reg.megaplexcon.org
-run palmetto-fur-the-season.json https://reg.palmettofurtheseason.org
 run pawcon.json https://reg.pacanthro.org
 run woods-flock.json https://reg.woodsflock.com
 
