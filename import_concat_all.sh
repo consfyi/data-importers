@@ -55,7 +55,6 @@ run indyfurcon.json https://reg.indyfurcon.com
 run its-ruff-out.json https://reg.ruffout.org
 run las-vegas-fur-con.json https://reg.lasvegasfurcon.org
 run megaplex.json https://reg.megaplexcon.org
-run palmetto-fur-the-season.json https://reg.palmettofurtheseason.org
 run pawcon.json https://reg.pacanthro.org
 run woods-flock.json https://reg.woodsflock.com
 
